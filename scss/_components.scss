@@ -1,0 +1,78 @@
+// scss/_components.scss
+@import 'variables';
+
+.movie-card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease-in-out;
+  border-radius: $card-radius;
+  background: rgba(224, 212, 212, 0.02);
+  overflow: hidden;
+
+  &:hover {
+    transform: scale(1.03);
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.28);
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  &__body {
+    padding: 1rem;
+  }
+
+  &__title {
+    color: $accent;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* estilos específicos de tu HTML actual (info-pelicula etc.) */
+.contenedor {
+  display: flex;
+  gap: 1.5rem;
+  padding: 2rem;
+
+  .imagen-pelicula {
+    flex: 0 0 320px;
+
+    img {
+      width: 100%;
+      border-radius: $card-radius;
+      display: block;
+    }
+  }
+
+  .info-pelicula {
+    flex: 1;
+
+    .titulo-pelicula {
+      font-size: 2rem;
+      color: white;
+    }
+
+    h3 { color: $accent; }
+
+    .detalles {
+      margin-top: 1rem;
+
+      p { margin: 0.4rem 0; }
+
+      .badge {
+        margin-right: 0.3rem;
+      }
+    }
+  }
+}
+
+/* Interpolación ejemplo: clases dinámicas de películas */
+$genres: drama, action, thriller;
+@each $g in $genres {
+  .movie--#{$g} {
+    border: 3px solid if($g == drama, lighten($accent, 10%), $accent);
+  }
+}

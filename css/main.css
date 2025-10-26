@@ -1,0 +1,113 @@
+@charset "UTF-8";
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(22, 17, 70);
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+header {
+  background-image: linear-gradient(45deg, #0e0365, #070e46);
+  background-size: cover;
+  color: white;
+}
+header .contenedor-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+header .titulo-pagina a {
+  color: #fff;
+  text-decoration: none;
+}
+header .formulario-busqueda {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Footer base */
+footer {
+  background-color: #0e0365;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.movie-card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease-in-out;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  overflow: hidden;
+}
+.movie-card:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+.movie-card__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.movie-card__body {
+  padding: 1rem;
+}
+.movie-card__title {
+  color: #f50b0b;
+  margin-bottom: 0.5rem;
+}
+
+/* estilos específicos de tu HTML actual (info-pelicula etc.) */
+.contenedor {
+  display: flex;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.contenedor .imagen-pelicula {
+  flex: 0 0 320px;
+}
+.contenedor .imagen-pelicula img {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+}
+.contenedor .info-pelicula {
+  flex: 1;
+}
+.contenedor .info-pelicula .titulo-pelicula {
+  font-size: 2rem;
+  color: white;
+}
+.contenedor .info-pelicula h3 {
+  color: #f50b0b;
+}
+.contenedor .info-pelicula .detalles {
+  margin-top: 1rem;
+}
+.contenedor .info-pelicula .detalles p {
+  margin: 0.4rem 0;
+}
+.contenedor .info-pelicula .detalles .badge {
+  margin-right: 0.3rem;
+}
+
+/* Interpolación ejemplo: clases dinámicas de películas */
+.movie--drama {
+  border: 3px solid rgb(247.0078740157, 59.9921259843, 59.9921259843);
+}
+
+.movie--action {
+  border: 3px solid #f50b0b;
+}
+
+.movie--thriller {
+  border: 3px solid #f50b0b;
+}
+
+/*# sourceMappingURL=main.css.map */
